@@ -1,0 +1,1 @@
+In this section we are talking about the process of restoring a corrupted system.
