@@ -1,0 +1,2 @@
+In case of corrupted supervisor you dont have any data lose of backups or backup configurations.
+Slixx is storing all backups details on the target storage and is able to restore them with his satellites.
