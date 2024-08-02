@@ -1,3 +1,5 @@
-* Getting Started
-  * Docker Installation
-    * [Supervisor](https://github.com/Kroseida/slixx/wiki/Docker-Installation)
+* [Home](home)
+* [Getting Started](getting-started)
+  * [Introduction](getting-started/introduction)
+  * [Installation](getting-started/installation)
+  * [Quick Start](getting-started/quick-start)
