@@ -1,2 +1,2 @@
-* Getting Started
-  * [Docker Installation](https://github.com/Kroseida/slixx/wiki/Docker-Installation)
+## * Getting Started
+##   * [Docker Installation](https://github.com/Kroseida/slixx/wiki/Docker-Installation)
